@@ -1,0 +1,30 @@
+{
+  "_comment": "Produced by Druckling's own signer (src/domains/developer/src/domain/webhook-signature.ts). Verify with now = timestamp.",
+  "secret": "whsec_nzV7uslVKD/ugfVEfejnz96OTWVG8NrovbWGxXA20rs=",
+  "previous_secret": "whsec_KXjtVql+PvWMm+Yhujh5l990LEw6nsMoeQn6DBT9cLY=",
+  "timestamp": 1792969000,
+  "document_event": {
+    "body": "{\"id\":\"evt_Q2m8XkL0pVa7RtYz\",\"object\":\"event\",\"type\":\"document.rendered\",\"created_at\":\"2026-10-25T23:16:40.000Z\",\"test_mode\":true,\"data\":{\"id\":\"pdf_7no82AG9cHZYjpRJ\",\"object\":\"document\",\"status\":\"rendered\",\"template\":\"invoice-standard\",\"version\":1,\"filename\":\"INV-2041.pdf\",\"pages\":1,\"size_bytes\":36033,\"url\":\"https://files.example.com/renders/pdf_7no82AG9cHZYjpRJ.pdf?signature=test\",\"expires_at\":\"2026-11-24T23:12:36.757Z\",\"error\":null,\"einvoice\":null,\"test_mode\":true,\"created_at\":\"2026-10-25T23:12:36.424Z\"}}",
+    "headers": {
+      "webhook-id": "evt_Q2m8XkL0pVa7RtYz",
+      "webhook-timestamp": "1792969000",
+      "webhook-signature": "v1,igzQ8dk9gplQehMI0oJaWd5KSYKuDiY722JXREssTQo="
+    }
+  },
+  "rotation_event": {
+    "body": "{\"id\":\"evt_Q2m8XkL0pVa7RtYz\",\"object\":\"event\",\"type\":\"document.rendered\",\"created_at\":\"2026-10-25T23:16:40.000Z\",\"test_mode\":true,\"data\":{\"id\":\"pdf_7no82AG9cHZYjpRJ\",\"object\":\"document\",\"status\":\"rendered\",\"template\":\"invoice-standard\",\"version\":1,\"filename\":\"INV-2041.pdf\",\"pages\":1,\"size_bytes\":36033,\"url\":\"https://files.example.com/renders/pdf_7no82AG9cHZYjpRJ.pdf?signature=test\",\"expires_at\":\"2026-11-24T23:12:36.757Z\",\"error\":null,\"einvoice\":null,\"test_mode\":true,\"created_at\":\"2026-10-25T23:12:36.424Z\"}}",
+    "headers": {
+      "webhook-id": "evt_Q2m8XkL0pVa7RtYz",
+      "webhook-timestamp": "1792969000",
+      "webhook-signature": "v1,igzQ8dk9gplQehMI0oJaWd5KSYKuDiY722JXREssTQo= v1,EB9VZ/NCXrRtmmIBdWNCMwMBmMFqUseq48LkH8ewras="
+    }
+  },
+  "ping_event": {
+    "body": "{\"id\":\"evt_P1ngTestEvent0001\",\"object\":\"event\",\"type\":\"webhook.ping\",\"created_at\":\"2026-10-25T23:20:00.000Z\",\"test_mode\":false,\"data\":{\"object\":\"ping\",\"endpoint_id\":\"whe_4Fq9LmZ2xR8tKpWc\",\"message\":\"Test event from Druckling. Verify the signature, then answer with any 2xx status.\"}}",
+    "headers": {
+      "webhook-id": "evt_P1ngTestEvent0001",
+      "webhook-timestamp": "1792969000",
+      "webhook-signature": "v1,bgH6U9//hYwTEqKxPTeNnOBEWG/SUjdabkaZSAp09/Y="
+    }
+  }
+}
