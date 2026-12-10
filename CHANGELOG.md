@@ -3,6 +3,10 @@
 All notable changes to `druckling/druckling-php` are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the package uses [Semantic Versioning](https://semver.org/).
 
+## 0.1.1 (2026-12-10)
+
+- `embedSessions->create(..., locale: 'es')` also accepts Spanish (`es`) and Portuguese (`pt`).
+
 ## 0.1.0 (2026-12-09)
 
 - `embedSessions->create(..., locale: 'de')` opens the editor in English (`en`, default), German (`de`) or French (`fr`); `EmbedSession::$locale`.

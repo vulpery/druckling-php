@@ -30,7 +30,7 @@ final class EmbedSessions
      * @param int|null $expiresIn Seconds until the session ends, 60–3600 (default 1800).
      * @param array{id: string, name?: string|null}|null $user Who is editing; shown in request logs and on the versions they publish.
      * @param array{mode?: string, accent?: string}|null $theme `mode` is `light` (default), `dark` or `system`; `accent` is `#rgb` or `#rrggbb`.
-     * @param string|null $locale The editor's language: `en` (default), `de` or `fr`.
+     * @param string|null $locale The editor's language: `en` (default), `de`, `fr`, `es` or `pt`.
      */
     public function create(
         string $template,

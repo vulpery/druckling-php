@@ -23,7 +23,7 @@ final class EmbedSession
      * @param EmbedSessionUser|null $user Your user, as you described them.
      * @param string $status `active`, `expired` or `revoked` (the STATUS_* constants).
      * @param array<mixed> $raw The session exactly as the API returned it.
-     * @param string $locale Language of the editor: `en`, `de` or `fr`.
+     * @param string $locale Language of the editor: `en`, `de`, `fr`, `es` or `pt`.
      */
     public function __construct(
         public readonly string $id,
