@@ -57,7 +57,7 @@ final class ClientTest extends TestCase
         self::assertSame('https://api.example.test/v1/templates', $request->url);
         self::assertSame('Bearer dr_test_123', $request->header('authorization'));
         self::assertSame('application/json', $request->header('accept'));
-        self::assertMatchesRegularExpression('#^druckling-php/0\.1\.0 \(php \d+\.\d+\)$#', (string) $request->header('user-agent'));
+        self::assertMatchesRegularExpression('#^druckling-php/' . preg_quote(Druckling::VERSION, '#') . ' \(php \d+\.\d+\)$#', (string) $request->header('user-agent'));
         self::assertNull($request->header('content-type'));
         self::assertNull($request->body);
         self::assertSame(60.0, $request->timeout);
